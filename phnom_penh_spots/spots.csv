@@ -1,0 +1,48 @@
+SpotID,Name,Category,CityProvince,District,Contact,PriceRange,Rating,OpeningYear,Status
+PP-HNG-0001,Brown Coffee (BKK1),Café,Phnom Penh,Boeung Keng Kang,+855 23 990 552,Moderate,4.5,2009,Active
+PP-HNG-0002,Temple Coffee & Bakery,Café,Phnom Penh,Boeung Keng Kang,+855 23 214 418,Moderate,4.4,2012,Active
+PP-HNG-0003,Backyard Café,Café,Phnom Penh,Boeung Keng Kang,+855 98 776 543,Moderate,4.6,2016,Active
+PP-HNG-0004,Feel Good Coffee Roasters,Café,Phnom Penh,Boeung Keng Kang,+855 93 882 211,Moderate,4.7,2018,Active
+PP-HNG-0005,Fika Café & Lounge,Café,Phnom Penh,Boeung Keng Kang,+855 77 445 901,Moderate,4.3,2019,Active
+PP-HNG-0006,ARTillery Arts Café,Café,Phnom Penh,Daun Penh,+855 12 803 345,Cheap,4.5,2015,Active
+PP-HNG-0007,Enso Café,Café,Phnom Penh,Daun Penh,+855 93 550 102,Moderate,4.4,2013,Active
+PP-HNG-0008,Arabica Phnom Penh,Café,Phnom Penh,Daun Penh,+855 23 900 128,Expensive,4.6,2021,Active
+PP-HNG-0009,Connecting Hands Training Café,Café,Phnom Penh,Daun Penh,+855 12 678 234,Cheap,4.5,2014,Active
+PP-HNG-0010,Joma Bakery Café,Café,Phnom Penh,Daun Penh,+855 23 217 403,Moderate,4.3,2011,Active
+PP-HNG-0011,Eleven One Kitchen,Café,Phnom Penh,Chamkarmon,+855 23 987 612,Moderate,4.7,2017,Active
+PP-HNG-0012,La Chronique,Café,Phnom Penh,Chamkarmon,+855 12 556 301,Moderate,4.4,2018,Active
+PP-HNG-0013,Maloop Garden Café,Café,Phnom Penh,Chamkarmon,+855 93 227 889,Moderate,4.5,2019,Active
+PP-HNG-0014,Brown Coffee (Sothearos),Café,Phnom Penh,Chamkarmon,+855 23 990 553,Moderate,4.4,2015,Active
+PP-HNG-0015,Sister Srey Café,Café,Phnom Penh,Daun Penh,+855 12 334 870,Cheap,4.6,2010,Active
+PP-HNG-0016,Java Creative Café,Café,Phnom Penh,Daun Penh,+855 23 225 602,Cheap,4.2,2005,Active
+PP-HNG-0017,Osja Coffee,Café,Phnom Penh,Boeung Keng Kang,+855 98 551 449,Moderate,4.3,2020,Active
+PP-HNG-0018,The Shop,Café,Phnom Penh,Daun Penh,+855 23 986 964,Moderate,4.5,2009,Active
+PP-HNG-0019,Malis Restaurant,Restaurant,Phnom Penh,Daun Penh,+855 23 221 022,Expensive,4.6,2008,Active
+PP-HNG-0020,Friends Restaurant (Mith Samlanh),Restaurant,Phnom Penh,Daun Penh,+855 12 802 072,Moderate,4.6,2004,Active
+PP-HNG-0021,Romdeng Restaurant,Restaurant,Phnom Penh,Daun Penh,+855 92 219 565,Moderate,4.5,2008,Active
+PP-HNG-0022,Topaz Restaurant,Restaurant,Phnom Penh,Chamkarmon,+855 23 221 503,Expensive,4.4,2002,Active
+PP-HNG-0023,Khmer Surin Restaurant,Restaurant,Phnom Penh,Boeung Keng Kang,+855 23 362 990,Moderate,4.3,2007,Active
+PP-HNG-0024,Foreign Correspondents Club (FCC),Bar & Restaurant,Phnom Penh,Daun Penh,+855 23 210 142,Expensive,4.1,1993,Active
+PP-HNG-0028,Zeppelin Café & Bar,Bar,Phnom Penh,Daun Penh,+855 23 998 102,Cheap,4.0,2006,Active
+PP-HNG-0029,Score! Sports Bar,Bar,Phnom Penh,Boeung Keng Kang,+855 23 211 400,Moderate,4.1,2010,Active
+PP-HNG-0030,Elephant Bar at Raffles,Bar,Phnom Penh,Daun Penh,+855 23 981 888,Expensive,4.6,1929,Active
+PP-HNG-0031,Above Eleven Rooftop Bar,Rooftop Bar,Phnom Penh,Boeung Keng Kang,+855 23 215 011,Expensive,4.5,2013,Active
+PP-HNG-0032,Sora Sky Bar (Vattanac Capital),Rooftop Bar,Phnom Penh,Daun Penh,+855 23 217 388,Expensive,4.4,2014,Active
+PP-HNG-0033,Le Moon Rooftop Bar,Rooftop Bar,Phnom Penh,Daun Penh,+855 23 220 036,Expensive,4.3,2011,Active
+PP-HNG-0034,Eclipse Sky Bar,Rooftop Bar,Phnom Penh,Chamkarmon,+855 23 430 888,Expensive,4.2,2016,Active
+PP-HNG-0035,Khmer Funk Sky Bar (TRIBE Hotel),Rooftop Bar,Phnom Penh,Daun Penh,+855 23 989 001,Expensive,4.5,2020,Active
+PP-HNG-0036,Phnom Penh Night Market (Phsar Reatrey),Night Market,Phnom Penh,Daun Penh,+855 23 220 100,Free,4.4,2008,Active
+PP-HNG-0037,Russian Market (Tuol Tom Poung),Market,Phnom Penh,Chamkarmon,+855 23 987 234,Free,4.2,1980,Active
+PP-HNG-0038,Central Market (Phsar Thmei),Market,Phnom Penh,Daun Penh,+855 23 430 000,Free,4.1,1937,Active
+PP-HNG-0039,Sisowath Quay (Riverside Promenade),Park & Promenade,Phnom Penh,Daun Penh,N/A,Free,4.5,1953,Active
+PP-HNG-0040,Wat Phnom Garden & Park,Park,Phnom Penh,Daun Penh,+855 23 430 500,Cheap,4.4,1373,Active
+PP-HNG-0041,Olympic Stadium Park,Park,Phnom Penh,7 Makara,N/A,Free,4.2,1964,Active
+PP-HNG-0042,Neak Banh Teuk Park (Riverside),Park,Phnom Penh,Chamkarmon,N/A,Free,4.0,2002,Active
+PP-HNG-0043,Factory Phnom Penh (Co-working),Co-working Space,Phnom Penh,Chamkarmon,+855 23 900 600,Moderate,4.4,2017,Active
+PP-HNG-0044,The Desk 295 (Co-working),Co-working Space,Phnom Penh,Daun Penh,+855 93 771 295,Moderate,4.5,2018,Active
+PP-HNG-0045,TRIBE Co-working Space,Co-working Space,Phnom Penh,Daun Penh,+855 23 989 002,Expensive,4.3,2020,Active
+PP-HNG-0046,Phare The Cambodian Circus,Entertainment,Phnom Penh,Chamkarmon,+855 15 499 480,Expensive,4.9,2013,Active
+PP-HNG-0047,The Flicks Cinema & Bar,Cinema & Bar,Phnom Penh,Boeung Keng Kang,+855 23 993 755,Moderate,4.4,2011,Active
+PP-HNG-0048,AEON Mall 1 (Food Court & Hangout),Shopping Mall,Phnom Penh,Chamkarmon,+855 23 885 885,Cheap,4.3,2014,Active
+PP-HNG-0049,Vattanac Capital Mall,Shopping Mall,Phnom Penh,Daun Penh,+855 23 217 388,Moderate,4.2,2014,Active
+PP-HNG-0050,Bophana Audiovisual Resource Center,Art & Culture Space,Phnom Penh,Daun Penh,+855 23 992 174,Free,4.6,2006,Active
