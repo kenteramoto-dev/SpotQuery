@@ -1,0 +1,11 @@
+# Ignore temporary test files
+test.py
+hmtl test/
+
+# Ignore local VS Code settings
+settings.json
+.vscode/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
